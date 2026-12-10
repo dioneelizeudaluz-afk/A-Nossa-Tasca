@@ -8,11 +8,14 @@ export default {
     extend: {
       colors: {
         tasca: {
-          black: '#1a1a1a',
-          white: '#fdfbf7',
-          beige: '#e8d8c8',
-          warm: '#d4a373',
-          darkbeige: '#c2a78b',
+          black: '#0a0a0a',
+          darkgray: '#171717',
+          card: '#1f1f1f',
+          border: '#333333',
+          white: '#f5f5f5',
+          beige: '#d4c4b0',
+          gold: '#cfa86e',
+          goldhover: '#b88f54',
         }
       },
       fontFamily: {
