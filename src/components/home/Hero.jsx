@@ -15,12 +15,13 @@ export function Hero() {
       
       <div className="relative z-10 flex flex-col items-center text-center px-4 max-w-4xl mx-auto mt-16 md:mt-20">
         
-        {/* Logotipo em Circulo */}
+        {/* Logotipo em Circulo com text-hide para falhas de carregamento */}
         <div className="w-[210px] h-[210px] md:w-[260px] md:h-[260px] bg-white rounded-full flex items-center justify-center mb-8 shadow-2xl border-4 border-tasca-black/10 overflow-hidden">
           <img 
             src="/images/file_00000000725c8211bd2c5420b2c3e29a.png" 
-            alt="A Nossa Tasca Logo" 
-            className="w-[80%] h-[80%] object-contain"
+            alt="" 
+            className="w-[80%] h-[80%] object-contain text-transparent"
+            style={{ color: 'transparent' }}
           />
         </div>
 
