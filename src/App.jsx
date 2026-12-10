@@ -3,6 +3,7 @@ import { TopBar } from "./components/layout/TopBar";
 import { MobileBottomNav } from "./components/layout/MobileBottomNav";
 import { Footer } from "./components/layout/Footer";
 import { WhatsAppButton } from "./components/layout/WhatsAppButton";
+import { CartDrawer } from "./components/cart/CartDrawer";
 import { Home } from "./pages/Home";
 import { About } from "./pages/About";
 import { Gallery } from "./pages/Gallery";
@@ -12,7 +13,7 @@ import { Contacts } from "./pages/Contacts";
 
 function App() {
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="flex flex-col min-h-screen bg-tasca-black">
       <TopBar />
       <div className="flex-grow pb-16 md:pb-0">
         <Routes>
@@ -27,6 +28,7 @@ function App() {
       <Footer />
       <WhatsAppButton />
       <MobileBottomNav />
+      <CartDrawer />
     </div>
   );
 }
