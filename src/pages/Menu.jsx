@@ -12,21 +12,22 @@ export function Menu() {
     : menuData.filter(item => item.category === activeCategory);
 
   return (
-    <main className="pt-24 md:pt-32 pb-24 min-h-screen bg-tasca-white">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <main className="pt-20 md:pt-32 pb-24 min-h-screen bg-tasca-black">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle 
           title="O Nosso Menu" 
-          subtitle="Pratos preparados com os melhores ingredientes" 
+          subtitle="Selecione os pratos para a sua reserva" 
+          light
         />
 
         {/* Filtros */}
-        <div className="flex flex-wrap justify-center gap-2 mb-8 md:mb-12 sticky top-16 md:top-20 bg-tasca-white/95 backdrop-blur py-2 z-30">
+        <div className="flex flex-wrap justify-center gap-2 mb-8 md:mb-12 sticky top-16 md:top-20 bg-tasca-black/95 backdrop-blur-md py-4 z-30 border-b border-tasca-border/30">
           <button
             onClick={() => setActiveCategory("Todos")}
-            className={`px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-medium transition-colors ${
+            className={`px-4 py-2 rounded-full text-xs md:text-sm font-medium transition-colors border ${
               activeCategory === "Todos"
-                ? "bg-tasca-black text-tasca-warm"
-                : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                ? "bg-tasca-gold text-tasca-black border-tasca-gold"
+                : "bg-transparent text-tasca-beige border-tasca-border hover:border-tasca-gold"
             }`}
           >
             Todos
@@ -35,10 +36,10 @@ export function Menu() {
             <button
               key={cat}
               onClick={() => setActiveCategory(cat)}
-              className={`px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-medium transition-colors ${
+              className={`px-4 py-2 rounded-full text-xs md:text-sm font-medium transition-colors border ${
                 activeCategory === cat
-                  ? "bg-tasca-black text-tasca-warm"
-                  : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                  ? "bg-tasca-gold text-tasca-black border-tasca-gold"
+                  : "bg-transparent text-tasca-beige border-tasca-border hover:border-tasca-gold"
               }`}
             >
               {cat}
@@ -47,17 +48,17 @@ export function Menu() {
         </div>
 
         {/* Lista de Pratos */}
-        <div className="space-y-8 md:space-y-12">
+        <div className="space-y-12 md:space-y-16">
           {(activeCategory === "Todos" ? CATEGORIES : [activeCategory]).map((category) => {
             const items = filteredMenu.filter(item => item.category === category);
             if (items.length === 0) return null;
 
             return (
               <div key={category}>
-                <h3 className="text-xl md:text-2xl font-serif font-bold text-tasca-black mb-4 md:mb-6 border-b border-tasca-warm/30 pb-2">
-                  {category}
+                <h3 className="text-2xl font-serif font-bold text-white mb-6 flex items-center gap-4">
+                  <span className="text-tasca-gold">//</span> {category}
                 </h3>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
                   {items.map((item) => (
                     <MenuCard key={item.id} item={item} />
                   ))}
@@ -67,7 +68,7 @@ export function Menu() {
           })}
         </div>
 
-        <div className="mt-12 md:mt-16 text-center text-xs md:text-sm text-gray-500 italic">
+        <div className="mt-16 text-center text-xs md:text-sm text-tasca-beige/50">
           <p>Para informacoes sobre alergenios, consulte a nossa equipa. Precos em Meticais (MZN).</p>
         </div>
       </div>
