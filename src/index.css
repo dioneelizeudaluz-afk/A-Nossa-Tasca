@@ -4,10 +4,26 @@
 
 @layer base {
   body {
-    @apply bg-tasca-white text-tasca-black font-sans antialiased;
+    @apply bg-tasca-black text-tasca-white font-sans antialiased;
   }
 }
 
 html {
   scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #cfa86e;
 }
