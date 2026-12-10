@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { ShoppingCart } from "lucide-react";
 import { useCart } from "../../context/CartContext";
+import logoImg from "../../assets/logo-tasca.png";
 
 export function TopBar() {
   const location = useLocation();
@@ -21,7 +22,7 @@ export function TopBar() {
           <div className="flex-shrink-0 flex items-center">
             <Link to="/" className="flex items-center gap-2">
               <img 
-                src="/logo-tasca.png" 
+                src={logoImg} 
                 alt="A Nossa Tasca Logo" 
                 className="h-12 w-auto object-contain"
               />
