@@ -19,12 +19,8 @@ export function TopBar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <div className="flex-shrink-0 flex items-center">
-            <Link to="/" className="flex items-center gap-2">
-              <img 
-                src="/images/a-nossa-tasca-logo.png" 
-                alt="A Nossa Tasca Logo" 
-                className="h-12 w-auto object-contain"
-              />
+            <Link to="/" className="text-2xl font-serif font-bold tracking-wider text-tasca-gold">
+              A Nossa Tasca
             </Link>
           </div>
           
