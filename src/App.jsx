@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
-import { Navbar } from "./components/layout/Navbar";
+import { TopBar } from "./components/layout/TopBar";
+import { MobileBottomNav } from "./components/layout/MobileBottomNav";
 import { Footer } from "./components/layout/Footer";
 import { WhatsAppButton } from "./components/layout/WhatsAppButton";
 import { Home } from "./pages/Home";
@@ -12,8 +13,8 @@ import { Contacts } from "./pages/Contacts";
 function App() {
   return (
     <div className="flex flex-col min-h-screen">
-      <Navbar />
-      <div className="flex-grow">
+      <TopBar />
+      <div className="flex-grow pb-16 md:pb-0">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/sobre" element={<About />} />
@@ -25,6 +26,7 @@ function App() {
       </div>
       <Footer />
       <WhatsAppButton />
+      <MobileBottomNav />
     </div>
   );
 }
