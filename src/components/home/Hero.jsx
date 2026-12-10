@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ChevronRight, Utensils } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 
 export function Hero() {
   return (
@@ -13,9 +13,19 @@ export function Hero() {
         }}
       />
       
-      <div className="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16 md:mt-20">
+      <div className="relative z-10 flex flex-col items-center text-center px-4 max-w-4xl mx-auto mt-16 md:mt-20">
+        
+        {/* Logotipo em Circulo */}
+        <div className="w-[210px] h-[210px] md:w-[260px] md:h-[260px] bg-white rounded-full flex items-center justify-center mb-8 shadow-2xl border-4 border-tasca-black/10 overflow-hidden">
+          <img 
+            src="/images/a-nossa-tasca-logo.png" 
+            alt="A Nossa Tasca Logo" 
+            className="w-[80%] h-[80%] object-contain"
+          />
+        </div>
+
         <span className="inline-flex items-center gap-2 text-tasca-gold text-xs md:text-sm font-semibold tracking-[0.2em] uppercase mb-6 bg-tasca-gold/10 px-4 py-2 rounded-full border border-tasca-gold/20">
-          <Utensils size={16} /> A Nossa Tasca
+          A Nossa Tasca
         </span>
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white leading-[1.1] mb-6">
           O Sabor que <br/> Nao se Esquece.
@@ -24,7 +34,7 @@ export function Hero() {
           Descubra os sabores autenticos de Portugal num ambiente acolhedor e elegante. Pratos preparados com tradicao e paixao.
         </p>
         
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full">
           <Link 
             to="/menu" 
             className="w-full sm:w-auto px-8 py-4 bg-tasca-gold text-tasca-black font-bold rounded-full hover:bg-tasca-goldhover transition-colors duration-300 flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(207,168,110,0.3)]"
