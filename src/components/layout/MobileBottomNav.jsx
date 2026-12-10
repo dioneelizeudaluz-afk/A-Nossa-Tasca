@@ -15,14 +15,10 @@ export function MobileBottomNav() {
 
   return (
     <>
-      {/* Mobile Header com Logo */}
+      {/* Mobile Header com Texto */}
       <div className="md:hidden fixed top-0 w-full z-50 bg-tasca-black/90 backdrop-blur-md border-b border-tasca-border h-16 flex items-center justify-center">
-        <Link to="/">
-          <img 
-            src="/images/a-nossa-tasca-logo.png" 
-            alt="A Nossa Tasca Logo" 
-            className="h-10 w-auto object-contain"
-          />
+        <Link to="/" className="text-xl font-serif font-bold tracking-wider text-tasca-gold">
+          A Nossa Tasca
         </Link>
       </div>
 
