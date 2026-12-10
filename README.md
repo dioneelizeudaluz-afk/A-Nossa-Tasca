@@ -25,10 +25,10 @@ Website profissional para o restaurante A Nossa Tasca.
 - `src/pages/`: Paginas do website
 - `src/lib/`: Dados e constantes (menu, contactos)
 - `src/context/`: Estado global (carrinho)
-- `src/assets/`: Ficheiros estaticos (imagens, logotipo)
+- `public/images/`: Imagens estaticas (logotipo)
 
 ## Configuracao e Assets
-- O logotipo oficial deve ser colocado em `src/assets/logo-tasca.png`.
+- O logotipo oficial deve ser colocado em `public/images/a-nossa-tasca-logo.png`.
 - Os precos do menu devem ser inseridos em `src/lib/menuData.js`.
 - Os dados de contacto encontram-se em `src/lib/constants.js`.
 - O botao de WhatsApp esta preparado mas desativado em `constants.js` (`whatsappEnabled: false`).
