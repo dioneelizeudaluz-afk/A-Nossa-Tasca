@@ -1,0 +1,32 @@
+import { Routes, Route } from "react-router-dom";
+import { Navbar } from "./components/layout/Navbar";
+import { Footer } from "./components/layout/Footer";
+import { WhatsAppButton } from "./components/layout/WhatsAppButton";
+import { Home } from "./pages/Home";
+import { About } from "./pages/About";
+import { Gallery } from "./pages/Gallery";
+import { Menu } from "./pages/Menu";
+import { Reservations } from "./pages/Reservations";
+import { Contacts } from "./pages/Contacts";
+
+function App() {
+  return (
+    <div className="flex flex-col min-h-screen">
+      <Navbar />
+      <div className="flex-grow">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/sobre" element={<About />} />
+          <Route path="/galeria" element={<Gallery />} />
+          <Route path="/menu" element={<Menu />} />
+          <Route path="/reservas" element={<Reservations />} />
+          <Route path="/contactos" element={<Contacts />} />
+        </Routes>
+      </div>
+      <Footer />
+      <WhatsAppButton />
+    </div>
+  );
+}
+
+export default App;
