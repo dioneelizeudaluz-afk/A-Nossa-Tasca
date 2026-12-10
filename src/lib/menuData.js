@@ -1,36 +1,36 @@
 export const menuData = [
   // CARNES
-  { id: "c1", name: "Bitoque sem Molho", desc: "Bife de vaca grelhado, acompanhado de batata frita, arroz e ovo estrelado.", category: "Carnes", price: 0 },
-  { id: "c2", name: "Franguinho", desc: "Frango assado no forno com tempero tradicional da casa.", category: "Carnes", price: 0 },
-  { id: "c3", name: "Espetadas Madeirenses", desc: "Espetadas de carne de vaca temperadas com alho e louro, grelhadas na brasa.", category: "Carnes", price: 0 },
-  { id: "c4", name: "Entrecosto com Favas", desc: "Entrecosto suculento cozinhado lentamente com favas frescas.", category: "Carnes", price: 0 },
-  { id: "c5", name: "Carne de Porco a Alentejana", desc: "Carne de porco marinada, ameijoas e batatas fritas em cubos.", category: "Carnes", price: 0 },
-  { id: "c6", name: "Chicken Strips", desc: "Tiras de frango panadas e crocantes, servidas com molho à escolha.", category: "Carnes", price: 0 },
+  { id: "c1", name: "Bitoque Alcatra", desc: "Bife de alcatra grelhado, acompanhado de batata frita, arroz e ovo estrelado.", category: "Carnes", price: 850 },
+  { id: "c2", name: "Bitoque Filete", desc: "Bife de filete grelhado, acompanhado de batata frita, arroz e ovo estrelado.", category: "Carnes", price: 1050 },
+  { id: "c3", name: "Bife do Lombo na brasa c/ batatas fritas", desc: "Bife de lombo tenro grelhado na brasa.", category: "Carnes", price: 1300 },
+  { id: "c4", name: "Franguinho a Nossa Tasca", desc: "Frango assado com salada ou batata frita. (Tempo de preparacao 30 min)", category: "Carnes", price: 820 },
+  { id: "c5", name: "Espetada madeirense de alcatra", desc: "Espetada de alcatra com milho frito ou batata frita.", category: "Carnes", price: 1300 },
+  { id: "c6", name: "Espetada madeirense de filete", desc: "Espetada de filete com milho frito ou batata frita.", category: "Carnes", price: 1450 },
+  { id: "c7", name: "Espetada de frango c/ camarao e ananas", desc: "Espetada de frango com camarao e ananas, acompanha milho frito ou batata frita.", category: "Carnes", price: 1100 },
+  { id: "c8", name: "Bifinhos de frango grelhados", desc: "Acompanhado de vegetais salteados.", category: "Carnes", price: 750 },
+  { id: "c9", name: "Medalhoes de filete de vaca", desc: "Medalhoes de filete de vaca grelhados.", category: "Carnes", price: 1450 },
+  { id: "c10", name: "Prego no prato de Alcatra", desc: "Prego de alcatra com batata frita e arroz.", category: "Carnes", price: 770 },
+  { id: "c11", name: "Prego no prato de filete", desc: "Prego de filete com batata frita e arroz.", category: "Carnes", price: 980 },
+  { id: "c12", name: "Picanha na brasa", desc: "Acompanha arroz branco e feijao preto. (2 pessoas - Tempo de preparacao 30 min)", category: "Carnes", price: 2850 },
 
   // PEIXES E MARISCOS
-  { id: "p1", name: "Garoupa com Pure", desc: "Filete de garoupa grelhado servido sobre puré de batata cremoso.", category: "Peixes e Mariscos", price: 0 },
-  { id: "p2", name: "Filete de Garoupa com Pure de Batata-Doce", desc: "Filete de garoupa grelhado com puré de batata-doce e legumes salteados.", category: "Peixes e Mariscos", price: 0 },
-  { id: "p3", name: "Bacalhau as Lascas", desc: "Lascas de bacalhau salteadas com cebola e alho, servidas com batata a murro.", category: "Peixes e Mariscos", price: 0 },
-  { id: "p4", name: "Camarão Cozido", desc: "Camarão fresco cozido no sal, servido com maionese caseira.", category: "Peixes e Mariscos", price: 0 },
-  { id: "p5", name: "Massada de Peixe com Gamba", desc: "Massa meada com peixe fresco e gambas em molho de tomate.", category: "Peixes e Mariscos", price: 0 },
+  { id: "p1", name: "Lombo de bacalhau c/ batatinha assada", desc: "Lombo de bacalhau assado no forno. (Tempo de preparacao 40 min)", category: "Peixes e Mariscos", price: 1800 },
+  { id: "p2", name: "Posta de bacalhau c/ broa de milho", desc: "Posta de bacalhau grelhada com broa. (Tempo de preparacao 40 min)", category: "Peixes e Mariscos", price: 1800 },
+  { id: "p3", name: "Bife de atum com molho vilao", desc: "Bife de atum grelhado com molho vilao.", category: "Peixes e Mariscos", price: 1100 },
 
   // PRATOS TRADICIONAIS
-  { id: "t1", name: "Milho Frito", desc: "Milho frito crocante, típico da Madeira.", category: "Pratos Tradicionais", price: 0 },
-  { id: "t2", name: "Peixinhos da Horta", desc: "Vagens envoltas em polme e fritas, acompanhadas de molho de alho.", category: "Pratos Tradicionais", price: 0 },
-
-  // SOBREMESAS
-  { id: "s1", name: "Baba de Camelo", desc: "Doce tradicional de leite condensado cozido com ovos.", category: "Sobremesas", price: 0 },
+  { id: "t1", name: "Sopa do dia (Dom a Sex)", desc: "Sopa caseira do dia.", category: "Pratos Tradicionais", price: 200 },
+  { id: "t2", name: "Sopa do dia (Sabado)", desc: "Sopa caseira especial de sabado.", category: "Pratos Tradicionais", price: 260 },
+  { id: "t3", name: "Sugestao do dia", desc: "Consulte o nosso staff para a sugestao diaria.", category: "Pratos Tradicionais", price: 0 },
 
   // ACOMPANHAMENTOS
-  { id: "a1", name: "Batata Frita", desc: "Porção de batata frita crocante.", category: "Acompanhamentos", price: 0 },
-  { id: "a2", name: "Arroz Branco", desc: "Porção de arroz branco solto.", category: "Acompanhamentos", price: 0 },
-  { id: "a3", name: "Salada Mista", desc: "Alface, tomate e cebola com vinagrete.", category: "Acompanhamentos", price: 0 },
-
-  // BEBIDAS
-  { id: "b1", name: "Agua Mineral 500ml", desc: "Água mineral sem gás.", category: "Bebidas", price: 0 },
-  { id: "b2", name: "Refrigerante Lata", desc: "Coca-Cola, Fanta ou Sprite.", category: "Bebidas", price: 0 },
-  { id: "b3", name: "Cerveja Nacional", desc: "Cerveja nacional 330ml.", category: "Bebidas", price: 0 },
-  { id: "b4", name: "Vinho da Casa (Copo)", desc: "Vinho tinto ou branco da casa.", category: "Bebidas", price: 0 },
+  { id: "a1", name: "Batatas fritas / Milho frito / Arroz de vegetais / Salada", desc: "Porcao individual de acompanhamento.", category: "Acompanhamentos", price: 210 },
+  { id: "a2", name: "Pure de batata", desc: "Pure cremoso de batata.", category: "Acompanhamentos", price: 220 },
+  { id: "a3", name: "Arroz branco", desc: "Porcao de arroz branco.", category: "Acompanhamentos", price: 190 },
+  { id: "a4", name: "Feijao preto", desc: "Porcao de feijao preto.", category: "Acompanhamentos", price: 380 },
+  { id: "a5", name: "Ovo estrelado", desc: "Ovo estrelado.", category: "Acompanhamentos", price: 80 },
+  { id: "a6", name: "Salada grega", desc: "Tomate, cebola, pepino, azeitonas, queijo feta e salsa.", category: "Acompanhamentos", price: 390 },
+  { id: "a7", name: "Vegetais salteados", desc: "Mix de vegetais salteados.", category: "Acompanhamentos", price: 350 },
 ];
 
 export const galleryData = [
