@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-tasca-white text-tasca-black font-sans antialiased;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
