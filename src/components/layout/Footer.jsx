@@ -4,7 +4,7 @@ import { RESTAURANT_INFO } from "../../lib/constants";
 
 export function Footer() {
   return (
-    <footer className="bg-tasca-black text-tasca-beige py-12 border-t border-tasca-darkbeige/20">
+    <footer className="bg-tasca-black text-tasca-beige py-12 pb-24 md:pb-12 border-t border-tasca-darkbeige/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           
@@ -53,7 +53,7 @@ export function Footer() {
         
         <div className="mt-12 pt-8 border-t border-tasca-darkbeige/20 text-center text-sm text-tasca-beige/50">
           <p>&copy; {new Date().getFullYear()} A Nossa Tasca. Todos os direitos reservados.</p>
-          <div className="mt-4 space-x-4">
+          <div className="mt-4 space-x-4 hidden md:block">
             <Link to="/reservas" className="hover:text-tasca-warm transition">Reservas</Link>
             <Link to="/menu" className="hover:text-tasca-warm transition">Menu</Link>
             <Link to="/contactos" className="hover:text-tasca-warm transition">Contactos</Link>
