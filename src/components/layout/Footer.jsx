@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { MapPin, Phone, Clock, Mail } from "lucide-react";
 import { RESTAURANT_INFO } from "../../lib/constants";
-import logoImg from "../../assets/logo-tasca.png";
 
 export function Footer() {
   return (
@@ -12,9 +11,9 @@ export function Footer() {
           <div>
             <Link to="/" className="inline-block mb-4">
               <img 
-                src={logoImg} 
+                src="/images/a-nossa-tasca-logo.png" 
                 alt="A Nossa Tasca Logo" 
-                className="h-16 w-auto object-contain"
+                className="h-16 w-auto object-contain bg-white rounded-full p-1"
               />
             </Link>
             <p className="text-sm text-tasca-beige/70 mb-6 leading-relaxed">
