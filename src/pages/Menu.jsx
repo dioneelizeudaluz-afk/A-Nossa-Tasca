@@ -13,7 +13,7 @@ export function Menu() {
 
   return (
     <main className="pt-20 md:pt-32 pb-24 min-h-screen bg-tasca-black">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 md:mt-0">
         <SectionTitle 
           title="O Nosso Menu" 
           subtitle="Selecione os pratos para a sua reserva" 
