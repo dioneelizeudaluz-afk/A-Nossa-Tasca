@@ -4,7 +4,7 @@ import { PopularDishes } from "../components/home/PopularDishes";
 
 export function Home() {
   return (
-    <main>
+    <main className="bg-tasca-black">
       <Hero />
       <AboutSection />
       <PopularDishes />
