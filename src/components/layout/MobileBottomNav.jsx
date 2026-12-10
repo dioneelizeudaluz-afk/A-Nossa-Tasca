@@ -1,7 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import { Home, Utensils, Phone, Calendar, ShoppingCart } from "lucide-react";
 import { useCart } from "../../context/CartContext";
-import logoImg from "../../assets/logo-tasca.png";
 
 export function MobileBottomNav() {
   const location = useLocation();
@@ -20,7 +19,7 @@ export function MobileBottomNav() {
       <div className="md:hidden fixed top-0 w-full z-50 bg-tasca-black/90 backdrop-blur-md border-b border-tasca-border h-16 flex items-center justify-center">
         <Link to="/">
           <img 
-            src={logoImg} 
+            src="/images/a-nossa-tasca-logo.png" 
             alt="A Nossa Tasca Logo" 
             className="h-10 w-auto object-contain"
           />
