@@ -16,7 +16,5 @@ export const CATEGORIES = [
   "Carnes",
   "Peixes e Mariscos",
   "Pratos Tradicionais",
-  "Acompanhamentos",
-  "Sobremesas",
-  "Bebidas"
+  "Acompanhamentos"
 ];
