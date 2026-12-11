@@ -16,10 +16,10 @@ export function WhatsAppButton() {
   return (
     <button
       onClick={handleClick}
-      className={`fixed bottom-20 md:bottom-6 right-6 z-40 p-3 md:p-4 rounded-full shadow-lg transition-transform duration-300 flex items-center justify-center ${
-        isEnabled 
-          ? "bg-[#25D366] hover:scale-110 cursor-pointer text-white" 
-          : "bg-gray-400 cursor-not-allowed text-gray-200 opacity-70"
+      className={`fixed bottom-20 md:bottom-6 right-6 z-40 p-3 md:p-4 rounded-full shadow-lg transition-transform duration-300 flex items-center justify-center bg-[#25D366] text-white ${
+        isEnabled
+          ? "hover:scale-110 cursor-pointer"
+          : "cursor-not-allowed"
       }`}
       aria-label="Contactar via WhatsApp"
       title={isEnabled ? "Contactar via WhatsApp" : "WhatsApp indisponivel brevemente"}
