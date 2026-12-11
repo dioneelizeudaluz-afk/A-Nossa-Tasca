@@ -37,7 +37,7 @@ export function Hero() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full">
           <Link 
             to="/menu" 
-            className="w-full sm:w-auto px-8 py-4 bg-tasca-gold text-tasca-black font-bold rounded-full hover:bg-tasca-goldhover transition-colors duration-300 flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(207,168,110,0.3)]"
+            className="w-full sm:w-auto px-8 py-4 bg-tasca-gold text-tasca-black font-bold rounded-full hover:bg-tasca-goldhover transition-colors duration-300 flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(255,255,255,0.12)]"
           >
             Explorar Menu <ChevronRight size={20} />
           </Link>
