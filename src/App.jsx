@@ -15,7 +15,7 @@ function App() {
   return (
     <div className="flex flex-col min-h-screen bg-tasca-black">
       <TopBar />
-      <div className="flex-grow pb-16 md:pb-0">
+      <main className="flex-grow pb-16 md:pb-0">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/sobre" element={<About />} />
@@ -24,7 +24,7 @@ function App() {
           <Route path="/reservas" element={<Reservations />} />
           <Route path="/contactos" element={<Contacts />} />
         </Routes>
-      </div>
+      </main>
       <Footer />
       <WhatsAppButton />
       <MobileBottomNav />
